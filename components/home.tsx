@@ -12,8 +12,8 @@ import { Video } from './video'
 // rdx.config.ts), which plain <a> tags do not get on their own.
 const DOWNLOAD = '/download' // vercel.json: the latest release's Sightline.zip
 const VERSION = '0.3.2'
-// The YouTube id of the video, once it is published. Empty: a placeholder.
-const VIDEO_ID = ''
+// The YouTube id of the demo video (empty: a "coming soon" placeholder).
+const VIDEO_ID = 'Oe0J6TV5Jig'
 
 /** Lucide-style outline icon. */
 function Icon({ children }: { children: ReactNode }) {
