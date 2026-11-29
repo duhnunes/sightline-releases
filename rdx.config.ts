@@ -7,7 +7,8 @@ export default defineConfig({
   // /sightline/* to this project. Every page and file lives under this prefix.
   basePath: '/sightline',
   description: 'Sightline: an in-game multi-monitor editor for American Truck Simulator and Euro Truck Simulator 2.',
-  // HTML and interface language: 'en' or 'pt-BR'. Your documents stay as written.
+  // HTML language. RDX 7 ships its interface text in English only; any other
+  // language needs a _labels.json catalog (rdx i18n sync).
   lang: 'en',
   // Site identity, SEO and link previews. '/' paths refer to files in public/.
   metadata: {
@@ -54,8 +55,8 @@ export default defineConfig({
     title: 'Sightline', // Text beside the logo; empty or omitted shows only the logo.
     logo: Logo, // A React component that accepts className, not an image path.
     actions: {
-      // No GitHub link in the navbar: an omitted action stays hidden (an
-      // empty url is refused by RDX 6.3.1, even with visible: false).
+      // No GitHub link in the navbar: an omitted action stays hidden (the
+      // url must be an absolute URL or '#', even with visible: false).
       showToggleMode: true,
     },
   },
