@@ -11,6 +11,7 @@ Sightline is free and closed source: its code is not published. So here is exact
 - **It runs only inside the game.** It is a plugin in the game's own `plugins` folder, loaded by the game when it starts and gone when the game closes. Nothing is installed in Windows.
 - **It uses the game's own multi-monitor commands**, the same `multimon` commands you can type in the game's console.
 - **It writes only its own files**, in `Documents\<game>\.sightline\`, plus `sightline.ini` next to the plugin. See [Where Sightline keeps its files](../01-getting-started/03-first-steps.mdx#where-sightline-keeps-its-files).
+- **It reads the language of your game profile**, to show its window in the same language. It reads the profile settings the game keeps in `Documents\<game>\` and in Steam's own folder (found in the Windows registry). It only reads them and never changes them. Pick a language yourself and it stops looking: see [Language](../02-guides/07-hotkey-and-settings.mdx#language).
 - **It changes your `multimon_config.sii` only when you press Save or restore a backup**, and keeps a copy of the old file every time.
 - **Deleted profiles and copies go to the Recycle Bin**, so you can get them back.
 - **To restart the game**, after you turn the multi-monitor mode on or off, it saves your progress and closes the game, and a small helper waits for the game to close, asks **Steam** to start it again and exits.
